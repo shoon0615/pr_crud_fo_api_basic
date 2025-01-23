@@ -1,0 +1,18 @@
+# spring.application.name=pr_crud_fo_api
+
+server:
+  port: 3001
+
+spring:
+  freemarker:
+    cache: false
+  config:
+    import:
+      - optional:classpath:application-url.yml
+
+---
+# Etc
+spring:
+  output:
+    ansi:
+      enabled: always   # console 모드별 색상 변환
